@@ -1,0 +1,36 @@
+plugins {
+    id "java-library"
+    id "maven-publish"
+    id "edu.wpi.first.GradleRIO" version "2026.2.1"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+    withSourcesJar()
+}
+
+dependencies {
+    // compileOnly: the robot project already has WPILib
+    wpi.java.deps.wpilib().each { compileOnly it }
+    wpi.java.vendor.java().each { compileOnly it }
+}
+
+// Installs into WPILib's local Maven folder, which robot projects already search
+def wpilibHome = System.getenv("PUBLIC") ?: System.getProperty("user.home")
+
+publishing {
+    publications {
+        maven(MavenPublication) {
+            groupId = "frc.keyboard"
+            artifactId = "keyboarddrive"
+            version = "2026.3.0"
+            from components.java
+        }
+    }
+    repositories {
+        maven { url = new File(wpilibHome, "wpilib/2026/maven").toURI() }
+        // Public copy, served by GitHub Pages
+        maven { name = "site"; url = file("docs/maven").toURI() }
+    }
+}

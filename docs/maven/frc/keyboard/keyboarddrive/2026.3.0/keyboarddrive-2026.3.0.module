@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "frc.keyboard",
+    "module": "keyboarddrive",
+    "version": "2026.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "keyboarddrive-2026.3.0.jar",
+          "url": "keyboarddrive-2026.3.0.jar",
+          "size": 9832,
+          "sha512": "663be750d78f5b76ad155a6d12791acf0b5e84576729f52d7b750b2df83e824d29b88ee11eebba2b8e597a4b8fe743832c050b41b4576ff274320ce00c8d7ad6",
+          "sha256": "68cb1336fb41ecd912f10f275e4ebb5e6bb3738b77b2194110900762dda87333",
+          "sha1": "4266d990686f79157a6877eb0a7faf33f7e36a29",
+          "md5": "d73414c2c48c208c8033b424ad9f2f2b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "keyboarddrive-2026.3.0.jar",
+          "url": "keyboarddrive-2026.3.0.jar",
+          "size": 9832,
+          "sha512": "663be750d78f5b76ad155a6d12791acf0b5e84576729f52d7b750b2df83e824d29b88ee11eebba2b8e597a4b8fe743832c050b41b4576ff274320ce00c8d7ad6",
+          "sha256": "68cb1336fb41ecd912f10f275e4ebb5e6bb3738b77b2194110900762dda87333",
+          "sha1": "4266d990686f79157a6877eb0a7faf33f7e36a29",
+          "md5": "d73414c2c48c208c8033b424ad9f2f2b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "keyboarddrive-2026.3.0-sources.jar",
+          "url": "keyboarddrive-2026.3.0-sources.jar",
+          "size": 3751,
+          "sha512": "ea10f3460aa9157f673ab55908e1abe8590cbb0653a3ca8bab69b40516e4b3281a72c9ee4313ee65e78747c47935390769d181c18b4eca40fdb4cdfc9d5d0f3d",
+          "sha256": "d09f7db1342a034a778f51212082873e74c4ff5178e2930b11423bf9dda1b0d7",
+          "sha1": "5ca64e64defb63f61a4af272524f1d8cda2f1592",
+          "md5": "bbfdce0e81f50dda1966278158eb5d48"
+        }
+      ]
+    }
+  ]
+}

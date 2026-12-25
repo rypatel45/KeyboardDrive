@@ -1,0 +1,20 @@
+{
+    "fileName": "KeyboardDrive.json",
+    "name": "KeyboardDrive",
+    "version": "2026.3.0",
+    "frcYear": "2026",
+    "uuid": "6f1c2b9e-4a7d-4f3e-9b21-7d5e8c0a1f42",
+    "mavenUrls": [
+        "https://YOUR_GITHUB_NAME.github.io/KeyboardDrive/maven"
+    ],
+    "jsonUrl": "https://YOUR_GITHUB_NAME.github.io/KeyboardDrive/KeyboardDrive.json",
+    "javaDependencies": [
+        {
+            "groupId": "frc.keyboard",
+            "artifactId": "keyboarddrive",
+            "version": "2026.3.0"
+        }
+    ],
+    "jniDependencies": [],
+    "cppDependencies": []
+}
